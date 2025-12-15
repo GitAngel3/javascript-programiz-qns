@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Largest Among Three Numbers</title>
+</head>
+<body>
+    <h3>JavaScript Program to Find the Largest Among Three Numbers</h3>
+<p id="large"></p>  
+<script>
+    // program to find the largest among three numbers
+
+
+let x1 = parseFloat(prompt("Enter 1st number: "));
+let x2 = parseFloat(prompt("Enter 2nd number: "));
+let x3 = parseFloat(prompt("Enter 3rd number: "));
+
+let largest = Math.max(x1, x2, x3);
+
+ document.getElementById("large").innerHTML = "The largest number is " + largest;
+ 
+</script>  
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Check Prime Number</title>
+</head>
+
+<body>
+    <h3>Check Prime Number</h3>
+    <p id="prime"></p>
+    <script>
+        // program to check if a number is prime or not
+
+
+        const x = parseInt(prompt("Enter a positive number: "));
+        let isPrime = true;
+
+
+        if (x === 1) {
+            console.log("1 is neither prime nor composite number.");
+        }
+
+
+        else if (x > 1) {
+
+            for (let i = 2; i <= x / 2; i++) {
+                if (x % i == 0) {
+                    isPrime = false;
+                    break;
+                }
+            }
+
+            if (isPrime) {
+                document.getElementById("prime").innerHTML = x + 'is a prime number';
+            } else {
+                document.getElementById("prime").innerHTML = x + 'is a not prime number';
+            }
+        }
+
+
+        else {
+            document.getElementById("prime").innerHTML = "The number is not a prime number.";
+        }
+        "The largest number is " + largest;
+
+    </script>
+</body>
+
+</html>

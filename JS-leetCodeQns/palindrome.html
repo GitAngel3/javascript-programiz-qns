@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>palindrome number</title>
+</head>
+
+<body>
+    <h3>palindrome number check</h3>
+
+    <script>
+        const num = parseInt(prompt('Enter a number with multiple digits'));
+
+        function isPalindrome(num) {
+
+
+            let str = num.toString();
+
+
+            let reversedStr = str.split('').reverse().join('');
+
+
+            if (str === reversedStr) {
+                alert(num + " is a palindrome.");
+            } else {
+                alert(num + " is not a palindrome.");
+            }
+        }
+
+        isPalindrome(num)
+
+
+    </script>
+
+</body>
+
+</html>
