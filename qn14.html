@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h3>Print Prime Numbers</h3>
+    <script>
+        const a = parseInt(prompt('Enter lower limit:'));
+        const b = parseInt(prompt('Enter higher limit: '));
+        console.log(`The prime numbers between ${a} and ${b} are:`);
+
+
+        // Function to check if a number is prime
+        function isPrime(num) {
+            if (num < 2) return false;
+            for (let i = 2; i * i <= num; i++) {
+                if (num % i === 0) return false;
+            }
+            return true;
+        }
+
+        // Function to print primes in a range
+        function printPrimes(a, b) {
+            if (isNaN(a) || isNaN(b) || a > b) {
+                console.log("Invalid range");
+                return;
+            }
+            for (let i = a; i <= b; i++) {
+                if (isPrime(i)) console.log(i);
+            }
+        }
+
+        printPrimes(a, b);
+    </script>
+
+</body>
+
+</html>
