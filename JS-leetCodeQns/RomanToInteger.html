@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roman to Integer</title>
+</head>
+<body>
+    <h3>Roman to Integer</h3>
+    <script>
+        const roman = parseInt(prompt('Enter a Roman number to be converted to Integer'));
+        function romanToNumber(roman) {
+  
+    let values = {
+        I: 1,
+        V: 5,
+        X: 10,
+        L: 50,
+        C: 100,
+        D: 500,
+        M: 1000
+    };
+
+    let total = 0;
+
+  
+    for (let i = 0; i < roman.length; i++) {
+
+        let current = values[roman[i]];
+        let next = values[roman[i + 1]];
+
+      
+        if (next && current < next) {
+            total = total - current;
+        } else {
+            total = total + current;
+        }
+    }
+
+    return total;
+}
+
+console.log(romanToNumber(roman));   
+
+    </script>
+</body>
+</html>
